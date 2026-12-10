@@ -3,14 +3,14 @@ window.RESEARCH_ITEMS = [
     id: "why-catch-up",
     order: 1,
     theme: "featured",
-    type: "Working paper",
+    type: "Accepted manuscript",
     title: "Why Catch-Up Remains Rare",
-    status: "Revision submitted to World Development · WD-42132R1",
+    status: "Accepted for publication in World Development",
     description: "Why do industrial expansion and export success so rarely become technological catch-up? Comparing South Korea, Malaysia and Morocco across periods of expansion, crisis and restructuring, the paper shows that catch-up depends not on isolated policy instruments but on how four conditions reinforce one another over time: political commitment to bear and distribute the costs of learning; catch-up-specific economic reasoning able to sequence finance, technology and investment; reciprocity that makes public support conditional on productive progress; and state organisations capable of learning, enforcing obligations and correcting mistakes. Extending the analytical framework and the Morocco-specific diagnosis first developed in two French articles, the comparison explains why Korea preserved nationally controlled learning through successive restructurings, why Malaysia combined foreign-led production with selective national capability-building, and why Morocco's major industrial investments generated substantial production and engineering capabilities without comparable control over technology or broad labour absorption.",
-    pdfHref: "papers/why-catch-up-remains-rare-v20.pdf",
-    pdfLabel: "Download working paper (PDF)",
-    href: "https://doi.org/10.5281/zenodo.24356612",
-    linkLabel: "DOI record"
+    pdfHref: "papers/why-catch-up-remains-rare-accepted-manuscript.pdf",
+    pdfLabel: "Download accepted manuscript (PDF)",
+    href: "papers/why-catch-up-remains-rare.html",
+    linkLabel: "Paper page"
   },
   {
     id: "fdi-adjustment",
@@ -59,9 +59,9 @@ window.RESEARCH_ITEMS = [
     id: "merchant-marine",
     order: 6,
     theme: "industry",
-    type: "Working paper",
+    type: "Manuscript",
     title: "Instruments Without Architecture: Industrial Policy, Reciprocity Failure and the Dismantling of Productive Capacity in Morocco’s Merchant Marine",
-    status: "Working version under documentary revision",
+    status: "Under documentary revision",
     description: "Morocco’s merchant fleet once carried more than one third of the national freight bill, before contracting to thirteen vessels by 2022. Comparing Morocco with South Korea, the paper argues that policy instruments produce durable capabilities only when political commitment, economic coherence, reciprocity and implementation capacity form an enforceable architecture."
   },
   {
@@ -123,43 +123,43 @@ window.RESEARCH_ITEMS = [
     id: "kenitra-mobility",
     order: 12,
     theme: "cities",
-    type: "Project",
+    type: "Research project",
     title: "Labor Mobility as Kénitra’s Automotive Industry Took Shape",
-    status: "Project · manuscript prepared for Industrial and Corporate Change",
+    status: "Manuscript prepared for Industrial and Corporate Change",
     description: "Monthly employer records reveal how a new automotive labour market formed in Kénitra. Early recruitment campaigns drew heavily from a small number of local automotive employers, but sourcing broadened rapidly; former-coworker links continued to predict destinations without becoming permanent recruitment channels."
   },
   {
     id: "tanger-kenitra",
     order: 13,
     theme: "cities",
-    type: "Project",
+    type: "Research project",
     title: "Tanger–Kénitra : deux trajectoires d’industrialisation automobile",
-    status: "Project",
+    status: "Research project",
     description: "Using a common administrative framework, the paper compares how employment, earnings, entry and exit shaped two Moroccan automotive centres. Tangier and Kénitra produced different earnings trajectories, and the apparent industrial premium changes when the analysis follows entrants, incumbents and leavers separately."
   },
   {
     id: "employment-rebuilding",
     order: 14,
     theme: "cities",
-    type: "Project",
+    type: "Research project",
     title: "Rebuilding Registered Employment after Employer Disappearance: Gendered Trajectories in Morocco",
-    status: "Project",
+    status: "Research project",
     description: "Following 23,881 workers after 222 mixed-sex employers disappear from administrative records of formal employment, the paper finds that women accumulate 1.38 fewer months of registered employment over the next two years—about 14 percent of men's average post-event registered presence. Almost the entire gap arises before the first return: women wait 1.32 months longer, while post-return interruptions differ by only 0.07 months. They are also 6.35 percentage points less likely to remain continuously registered throughout months 19–24, with the deficit concentrated in establishing a durable relation with a new employer. The event is an administrative disappearance from the records, not necessarily a legal closure or a directly observed unemployment spell."
   },
   {
     id: "um6p-benguerir",
     order: 15,
     theme: "cities",
-    type: "Working paper",
+    type: "Manuscript",
     title: "L’empreinte sans le débordement — l’UM6P à Benguerir",
-    status: "Manuscript",
+    status: "Public summary only",
     description: "The study separates the university’s direct local footprint from activity elsewhere in Benguerir’s formal economy. In 2017 the university represented 7.3 percent of registered workers and 46.2 percent of payroll; removing it nearly eliminates the average-pay gap, while the available sectoral evidence does not isolate unusual service, knowledge or construction spillovers from the wider territorial investment programme."
   },
   {
     id: "university-expansion",
     order: 16,
     theme: "cities",
-    type: "Working paper",
+    type: "Submitted manuscript",
     title: "When Do New Universities Reshape Local Economies? Evidence from Morocco’s Higher-Education Expansion",
     status: "Submitted to International Regional Science Review · IRSR-26-0371",
     description: "Combining a national registry of university openings with formal employment records for 2006–2024, the paper finds no common employment multiplier during the first eight post-opening years. Effects differ with cities’ initial characteristics, the type and scale of the institution, and the time required for demand, training and innovation mechanisms to emerge. A one-standard-deviation increase in baseline human capital is associated with an employment response lower by 0.201 log points.",
@@ -169,7 +169,7 @@ window.RESEARCH_ITEMS = [
     id: "road-connectivity",
     order: 17,
     theme: "cities",
-    type: "Working paper",
+    type: "Manuscript",
     title: "Road Connectivity and Formal Economic Reallocation: Evidence from Morocco",
     status: "Manuscript",
     description: "The paper links Morocco’s changing road network to bilateral movements of formal workers between establishment locations. Shorter travel times are systematically associated with larger worker flows. In the rural-road exercise, interurban exits and within-city establishment transitions are generally positive, sectoral concentration increases and the manufacturing share tends to decline. Export-exposure interactions are positive but imprecise, while final-import, input and capital-goods channels are not stable. With only 2.42 effective national corridors and corridor-level p = 0.285, the evidence establishes spatial and sometimes sectoral reallocation without isolating a single national export, import or manufacturing channel."
@@ -215,7 +215,7 @@ window.RESEARCH_ITEMS = [
     theme: "health",
     type: "Research programme",
     title: "Architectures sanitaires et production politique des inégalités dans le monde arabe",
-    status: "Project",
+    status: "Research programme",
     description: "This comparative programme treats health systems as distributive architectures linking financing, pooling, purchasing, provision, regulation and membership. Evidence across Arab countries shows why legal coverage or aggregate financing alone cannot predict effective access: citizenship segmentation, provider capacity, medicine systems and fragmented sovereignty organise different inequalities within formally similar systems."
   },
   {
@@ -235,7 +235,7 @@ window.RESEARCH_ITEMS = [
     id: "turkey-maternal",
     order: 24,
     theme: "health",
-    type: "Working paper",
+    type: "Submitted manuscript",
     title: "Primary-care reform and maternal-care delivery in Turkey: evidence from a staggered rollout",
     status: "Submitted to Journal of Health Services Research & Policy (SAGE) · JHSRP-26-869",
     description: "Turkey’s family-medicine rollout changed who participated in maternal-care production more clearly than it changed aggregate skilled-attendance coverage. Doctor-only participation rose while nurse and midwife participation fell; early antenatal contact improved, but the content and overall coverage results remained mixed, pointing to a reorganisation of care under a combined organisational and payment reform.",
@@ -284,9 +284,9 @@ window.RESEARCH_ITEMS = [
     id: "tunisia-insurance",
     order: 28,
     theme: "health",
-    type: "Project",
+    type: "Research project",
     title: "Covered Yet Exposed: Social Health Insurance, Provider Segmentation and Financial Protection in Tunisia",
-    status: "Project",
+    status: "Research project",
     description: "Tunisia unified its main social-insurance arrangements without fully integrating access to care. Catastrophic expenditure initially fell but later rose again, while public, private and reimbursement pathways remained associated with different provider choices and medicine exposure—evidence of common formal coverage combined with segmented care pathways."
   },
   {
