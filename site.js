@@ -36,7 +36,8 @@
     article.className = "academic-paper";
     article.id = item.id;
     const meta = [item.type, item.authors, item.status].filter(Boolean).join(" · ");
-    const pageHref = item.pdfHref ? item.pdfHref.replace(/\.pdf$/i, ".html") : "";
+    const hrefAlreadyTargetsPage = item.href && /\.html(?:[?#].*)?$/i.test(item.href);
+    const pageHref = item.pageHref || (!hrefAlreadyTargetsPage && item.pdfHref ? item.pdfHref.replace(/\.pdf$/i, ".html") : "");
     article.innerHTML = `
       <p class="paper-label">${meta}</p>
       <h3>${item.title}</h3>
